@@ -1,0 +1,393 @@
+li{
+    display: inline-block;
+    color: white;
+    font-size: 16px;
+    margin-right: 10px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+nav{
+    background-color: crimson;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 36%;
+}
+.contato{
+    text-align: left;
+    font-size: 20px;
+}
+.contato h1{
+    color: rgb(186,123,6);
+    font-weight: bold;
+}
+.titulo{
+    color: crimson;
+    font-size: 50px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.titulo1{
+    color: crimson;
+    font-size: 30px;
+    padding-top: 1%;
+    padding-bottom: 50px;
+}
+.titulo2{
+    color: crimson;
+    font-size: 15px;
+    padding-bottom: 1%;
+}
+.titulo3{
+    color: white;
+    font-size: 25px;
+    padding-bottom: 1%;
+    margin-top: 9%;
+    margin-bottom: 3%;
+}
+.titulo4{
+    color: crimson;
+    font-size: 25px;
+    margin-bottom: 3%;
+    margin-top: 2%;
+}
+.ultra div{
+    background-color: white;
+    border: 10px solid rgba(128, 128, 128, 0.209);
+    border-radius: 20px;
+}
+.ultra1 div{
+    background-color: white;
+    border: 10px solid rgba(128, 128, 128, 0.209);
+    border-radius: 20px;
+    width: 24%;
+}
+.ultra1{
+    box-sizing: border-box;
+    margin-left: 25%;
+}
+main div{
+    line-height: 22px;
+}
+.a1{
+    background-color: #055ba676;
+}
+.a2{
+    background-color: #023e738e;
+}
+.a3{
+    background-color: #f2390f75;
+}
+.bvc{
+    color: white;
+}
+button{
+    width: 40%;
+    height: 40%;
+    border-radius: 5px;
+    border: none;
+    margin-top: 2%;
+}
+body{
+    background-color: rgba(128, 128, 128, 0.209);
+}
+.a4{
+    font-size: 20px;
+}
+.nor{
+    font-size: 20px;
+    font-weight:600;
+    padding-top: 9%;
+    margin-bottom: 0.5%;
+}
+.hj{
+    margin-top: 2%;
+}
+.hj1{
+    margin-top: 4%;
+}
+.cop{
+    width: 63%;
+}
+.li{
+    color: black;
+    display: inline-block;
+    font-size: 15px;
+}
+.kl div{
+    height: 400px;
+}
+.pl div{
+    margin-bottom: 1.5%;
+    box-sizing: border-box;
+}
+.sh h1{
+    font-weight: bolder;
+    color: rgb(157, 113, 33);
+}
+.fg{
+    background: linear-gradient(90deg,rgba(129, 196, 255, 1) 0%, rgba(22, 88, 143, 1) 40%, rgba(231, 34, 46, 1) 84%);
+}
+.baixo{
+    padding-top: 4.5%;
+}
+.sla{
+    background-color: transparent;
+    color: white;
+    border: 1px white solid;
+    border-radius: 4px;
+    width: 20%;
+    height: 10%;
+    margin-top: 3%;
+}
+.gk{
+    background-image: url(../imagem/img1.jpg);
+    background-size: cover;
+    height: 280px;
+    border: 10px solid rgb(229, 229, 229);
+}
+.gk2{
+    background-image: url(../imagem/img2.png);
+    background-size: cover;
+    height: 280px;
+    border: 10px solid rgb(229, 229, 229);
+    background-color: white;
+}
+.gk3{
+    background-image: url(../imagem/img3.jpg);
+    background-size: cover;
+    height: 280px;
+    border: 10px solid rgb(229, 229, 229);
+}
+.gk4{
+    background-image: url(../imagem/img4.jpg);
+    background-size: cover;
+    height: 280px;
+    border: 10px solid rgb(229, 229, 229);
+}
+.gk5{
+    background-image: url(../imagem/img5.jpg);
+    background-size: cover;
+    height: 280px;
+    border: 10px solid rgb(229, 229, 229);
+    background-position: 50% 50%;
+}
+.gk6{
+    background-image: url(../imagem/img6.jpg);
+    background-size: cover;
+    height: 280px;
+    border: 10px solid rgb(229, 229, 229);
+}
+.gk7{
+    background-image: url(../imagem/img7.png);
+    height: 280px;
+    border: 10px solid rgb(229, 229, 229);
+    background-color: white;
+    background-position: 50% 50%;
+    background-size: 90%;
+    background-repeat: no-repeat;
+}
+.gk8{
+    background-image: url(../imagem/img8.png);
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    height: 280px;
+    border: 10px solid rgb(229, 229, 229);
+    background-color: white;
+}
+.gk9{
+    background-image: url(../imagem/img9.jpg);
+    background-size: cover;
+    height: 280px;
+    border: 10px solid rgb(229, 229, 229);
+}
+.gk10{
+    background-image: url(../imagem/img10.jpg);
+    background-size: cover;
+    height: 280px;
+    border: 10px solid rgb(229, 229, 229);
+}
+.gk11{
+    background-image: url(../imagem/img11.png);
+    background-size: cover;
+    height: 280px;
+    border: 10px solid rgb(229, 229, 229);
+    background-color: white;
+}
+.gk12{
+    background-image: url(../imagem/img12.jpg);
+    background-size: cover;
+    height: 280px;
+    border: 10px solid rgb(229, 229, 229);
+}
+.gk13{
+    background-image: url(../imagem/img13.png);
+    background-size: cover;
+    height: 280px;
+    border: 10px solid rgb(229, 229, 229);
+    background-color: white;
+}
+.longo input[type="submit"]{
+    margin-top: 33%;
+    width: 40%;
+    height: 12%;
+    border-radius: 10px;
+    border: none;
+    color: white;
+    background-color: rgb(0, 0, 0);
+}
+.longo{
+    color: white;
+}
+.gl1{
+    background-image: url(../imagem/cora.jpg);
+    color: white;
+    background-size: cover;
+    height: 180px;
+}
+.gl2{
+    background-image: url(../imagem/fotodada.jpg);
+    color: white;
+    background-size: cover;
+    height: 180px;
+}
+.gl3{
+    background-image: url(../imagem/leucemia-2-1.jpg);
+    color: white;
+    background-size: cover;
+    height: 180px;
+}
+.hk{
+    padding-top: 30%;
+}
+.jj input[type="submit"]{
+    width: 6%;
+    margin-left: 15%;
+    color: white;
+    border: none;
+    height: 20px;
+    background-color: crimson;
+}
+.jkj input[type="submit"]{
+    background-color: crimson;
+    color: white;
+    border: none;
+    width: 39%;
+    height: 10%;
+    border-radius: 7px;
+}
+.cor{
+    color: rgb(151,123,72);
+    font-size: 20px;
+}
+.cc2 div{
+    padding-top: 20px;
+    background-color: white;
+    border: 10px solid rgb(229, 229, 229);
+    border-radius: 20px;
+    margin-top: 30px;
+}
+.with:hover{
+    transition: 0.25s ease-in-out;
+    transform: scale(1.02);
+}
+.zap{
+    position: fixed;
+    z-index: 1;
+    top: 90%;
+    left: 92%;
+}
+.zap img{
+    width: 80px;
+    height: 80px;
+}
+.zap img:hover{
+    transform: scale(1.2);
+    transition: 0.10s ease-in-out;
+}
+.foco{
+    z-index: 2;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.481);
+    top: 0;
+    display: none;
+}
+.foco img{
+    margin-top: 400px;
+    margin-left: 45%;
+    z-index: 3;
+}
+#foco1:target{
+    display: block;
+}
+#foco2:target{
+    display: block;
+}
+#foco3:target{
+    display: block;
+}
+#foco4:target{
+    display: block;
+}
+#foco5:target{
+    display: block;
+}
+.tank{
+    position: fixed;
+    z-index: 1;
+    background-color: rgba(0, 0, 0, 0.481);
+    width: 100%;
+    height: 100%;
+    display: none;
+}
+.branco{
+    background-color: white;
+    margin-top: 20%;
+    height: 25%;
+    width: 30%;
+    margin-left: 35%;
+    border-radius: 8px;
+}
+.lado{
+    padding-left: 5%;
+    padding-top: 2%;
+}
+.branco img{
+    padding-left: 5%;
+    padding-top: 5%;
+}
+.voltar{
+    text-decoration: none;
+    background-color: rgba(0, 0, 0, 0.798);
+    color: white;
+    height: 13%;
+    width: 12%;
+    text-align: center;
+    border: none;
+    border-radius: 7px;
+    padding-top: 1.2%;
+    margin-left: 11px;
+    margin-top: 0.5%;
+}
+.voltar:active{
+    background-color: pink;
+    color: white;
+}
+.voltar:hover{
+    background-color: rgb(151,123,72);
+    color: white;
+}
+#corpo1:target{
+    display: block;
+}
+#corpo2:target{
+    display: block;
+}
+#corpo3:target{
+    display: block;
+}
+#corpo4:target{
+    display: block;
+}
